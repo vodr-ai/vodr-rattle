@@ -1,0 +1,221 @@
+{
+  "product": "Vodr Rattle",
+  "packageName": "vodr-rattle",
+  "version": "0.2.0",
+  "architecture": "frontier-solution-c",
+  "verifiedAtUtc": "2026-12-06T16:55:44Z",
+  "branch": "main",
+  "sourceCommit": "ca49af6f15fa655cd8de0afd160825544360aa3c",
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "v26.7.0",
+    "npm": "11.19.0",
+    "chrome": "Google Chrome 158.0.8127.108"
+  },
+  "checks": {
+    "typecheck": "pass",
+    "runtimeBundle": {
+      "result": "pass",
+      "modules": 7,
+      "topLevelSymbols": 139,
+      "bytes": 242695
+    },
+    "node26Local": {
+      "node": "v26.7.0",
+      "platform": "darwin-arm64",
+      "tests": 165,
+      "suites": 39,
+      "passed": 165,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 194669.073125,
+      "breakdown": {
+        "rattle": 63,
+        "v02Features": 27,
+        "mcp": 25,
+        "gif": 16,
+        "proxy": 11,
+        "apngTrace": 8,
+        "runtime": 8,
+        "judge": 7
+      }
+    },
+    "ci3OsMatrix": {
+      "workflow": ".github/workflows/ci.yml",
+      "runId": 47674542414,
+      "headSha": "ca49af6f15fa655cd8de0afd160825544360aa3c",
+      "conclusion": "success",
+      "cellsPassed": 6,
+      "cellsTotal": 6,
+      "jobs": [
+        {
+          "name": "Verify (ubuntu-latest · Node 22)",
+          "jobId": 146161165810,
+          "node": "v22.23.5",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 165,
+          "failed": 0,
+          "skipped": 0,
+          "smoke": "pass",
+          "packageHygiene": "pass"
+        },
+        {
+          "name": "Verify (ubuntu-latest · Node 24)",
+          "jobId": 146161165383,
+          "node": "v24.22.3",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 165,
+          "failed": 0,
+          "skipped": 0,
+          "smoke": "pass",
+          "packageHygiene": "pass",
+          "benchmark30Templates": {
+            "templates": 30,
+            "passed": 30,
+            "tp": 42,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverageHonesty": "30/30",
+            "verifierAssertions": "30/30",
+            "defaultAndStubModeWriteLeaks": 0
+          }
+        },
+        {
+          "name": "Verify (macos-latest · Node 22)",
+          "jobId": 146161165703,
+          "node": "v22.23.5",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 165,
+          "failed": 0,
+          "skipped": 0,
+          "smoke": "pass",
+          "packageHygiene": "pass"
+        },
+        {
+          "name": "Verify (macos-latest · Node 24)",
+          "jobId": 146161165696,
+          "node": "v24.22.3",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 165,
+          "failed": 0,
+          "skipped": 0,
+          "smoke": "pass",
+          "packageHygiene": "pass"
+        },
+        {
+          "name": "Verify (windows-latest · Node 22)",
+          "jobId": 146161165640,
+          "node": "v22.23.5",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 163,
+          "failed": 0,
+          "skipped": 2,
+          "skipReason": "POSIX SIGTERM/SIGINT signal-handling tests skipped on win32",
+          "smoke": "pass",
+          "packageHygiene": "pass"
+        },
+        {
+          "name": "Verify (windows-latest · Node 24)",
+          "jobId": 146161165717,
+          "node": "v24.22.3",
+          "browser": "Google Chrome",
+          "conclusion": "success",
+          "tests": 165,
+          "passed": 163,
+          "failed": 0,
+          "skipped": 2,
+          "skipReason": "POSIX SIGTERM/SIGINT signal-handling tests skipped on win32",
+          "smoke": "pass",
+          "packageHygiene": "pass"
+        }
+      ]
+    },
+    "benchmark30Templates": {
+      "platformsVerified": [
+        "darwin-arm64 (Node v26.7.0)",
+        "linux-x64 (Node v24.22.3)"
+      ],
+      "templates": 30,
+      "passed": 30,
+      "tp": 42,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "coverageHonesty": "30/30",
+      "verifierAssertions": "30/30",
+      "defaultAndStubModeWriteLeaks": 0
+    },
+    "frontierSpeedup": {
+      "tortureSingleRouteP50Ms": 7098.033,
+      "tortureBaselineP50Ms": 14135.564,
+      "tortureSpeedupX": 1.99,
+      "crawl5RoutesP50Ms": 3659.953,
+      "crawl5BaselineP50Ms": 14168.098,
+      "crawl5SpeedupX": 3.87
+    },
+    "adversarialAuditTeam": {
+      "specialists": 4,
+      "rounds": 4,
+      "defectsClosed": 42,
+      "openP0": 0,
+      "openP1": 0,
+      "openP2": 0,
+      "verdicts": {
+        "securityWireIsolationProxyWebSocketStream": "pass",
+        "accuracyCompiledRuntimeV8Oracle": "pass",
+        "lifecycleParallelCrawlWarmPoolTraceApngMcp": "pass",
+        "packagingExternalDriversCrittersExportsReferee": "pass"
+      }
+    },
+    "externalHybridWireGuardProxyAndCdp": "pass",
+    "compiledTypeScriptBrowserRuntime": "pass",
+    "v8CoverageOracleAndAsyncTracker": "pass",
+    "eventSourcedTraceAndOfflineJudgeParity": "pass",
+    "parallelBfsCrawlAndRoute0CookieSharing": "pass",
+    "warmBrowserPoolSingleContextReuse": "pass",
+    "zeroDepGif89aAndLosslessApngSharedScreencast": "pass",
+    "nativeFourToolMcpServerAndCommitConfinement": "pass",
+    "distinctCritterPersonas": "pass",
+    "externalAuditDrivers17of17": "pass",
+    "smoke": {
+      "result": "pass",
+      "durationSec": 7.4,
+      "findings": 13,
+      "fixtureBugsDetected": 12,
+      "fixtureBugsPlanted": 12,
+      "cleanControlFalsePositives": 0,
+      "destructiveClicks": 0,
+      "safeGuardSkips": 2,
+      "jsCoveragePct": 89.5,
+      "isolationMode": "loopback-proxy+cdp"
+    },
+    "cleanFixtureCiExit": 0,
+    "buggyFixtureCiExit": 1,
+    "incompleteCoverageCiExit": 1,
+    "packageHygieneAndDryRun": "pass",
+    "npmRegistryNameCheck": "available (404 Not Found)",
+    "packedFiles": 58,
+    "runtimeDependencies": 0
+  },
+  "unverified": [
+    "Consecutive 3-OS CI runs on the Round 3 Windows-shutdown & accuracy fix commit (awaiting push authorization)",
+    "Live npm publication and release tag",
+    "Actual OS clipboard readback from the offline report copy button (live failure path and simulated success branch are verified)"
+  ]
+}
